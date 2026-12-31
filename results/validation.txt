@@ -1,0 +1,9 @@
+Eq. 5 vs Eq. 10 5/2 0 1.11022302462516e-16
+Eq. 5 vs Eq. 10 5/2 1 2.22044604925031e-16
+Real symmetric triangular noise, including partial tiles: OK
+Optional softened interaction is not a scalar rescaling: OK
+N10 E0, MR overlap, residual 13.988692243032105 0.8376397790534156 1.4813936992289497e-11
+N12 E0, gap, residual 18.383183169868094 2.7748117312909155 9.638742957872412e-12
+N12 clean excitation gap, minimum other-sector margin at axial W=.005 0.02575893767523496 0.014875719784732453
+N 8 Hermiticity, M=0 restriction, projected free-particle minimum error 8.881784197001252e-16
+N 10 Hermiticity, M=0 restriction, projected free-particle minimum error 2.6645352591003757e-15

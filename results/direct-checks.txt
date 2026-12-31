@@ -1,0 +1,4 @@
+N10 dense eigh vs iterative, w, energy error, overlap error 0.001 5.329070518200751e-15 2.1774804181973195e-12
+N10 dense eigh vs iterative, w, energy error, overlap error 0.005 1.2434497875801753e-14 5.009834769253985e-10
+N10 dense eigh vs iterative, w, energy error, overlap error 0.019 3.552713678800501e-15 2.7622348852673895e-12
+N8 complex dense eigh + Gram vs iterative + SVD, energy error, gap error 4.973799150320701e-14 2.5874857811913898e-11
